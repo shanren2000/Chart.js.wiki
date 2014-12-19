@@ -1,7 +1,4 @@
----
-title: Line Chart
-anchor: line-chart
----
+
 ###Introduction
 A line chart is a way of plotting data points on a line.
 
