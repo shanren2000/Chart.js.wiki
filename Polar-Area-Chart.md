@@ -1,7 +1,4 @@
----
-title: Polar Area Chart
-anchor: polar-area-chart
----
+
 ### Introduction
 Polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value.
 
