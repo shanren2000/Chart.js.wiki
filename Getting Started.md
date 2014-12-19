@@ -1,7 +1,4 @@
----
-title: Getting started
-anchor: getting-started
----
+
 
 ###Include Chart.js
 
