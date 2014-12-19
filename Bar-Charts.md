@@ -1,7 +1,4 @@
----
-title: Bar Chart
-anchor: bar-chart
----
+
 
 ### Introduction
 A bar chart is a way of showing data as bars.
