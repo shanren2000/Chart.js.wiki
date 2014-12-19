@@ -1,7 +1,3 @@
----
-title: Advanced usage
-anchor: advanced-usage
----
 
 
 ### Prototype methods
