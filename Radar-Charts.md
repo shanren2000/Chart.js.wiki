@@ -1,7 +1,3 @@
----
-title: Radar Chart
-anchor: radar-chart
----
 
 ###Introduction
 A radar chart is a way of showing multiple data points and the variation between them.
