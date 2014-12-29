@@ -1,1 +1,1 @@
-Welcome to the Chart.js wiki!
+Welcome to the Chart.js wiki!  Please consult the documentation for up to date information.
